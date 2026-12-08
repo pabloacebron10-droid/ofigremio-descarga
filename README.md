@@ -1,5 +1,18 @@
 # OfiGremio · acceso a la aplicación
 
+## Qué es OfiGremio
+
+Sistema de gestión para autónomos y profesionales técnicos: fontanería, electricidad, climatización, cerrajería y reformas.
+
+- Presupuestos y partes de trabajo desde el móvil, con catálogo de materiales por gremio.
+- Firma manuscrita del cliente en pantalla y fotos de la intervención, incluidas en el PDF.
+- Vista de escritorio para la oficina y vista de tarjetas para trabajar en obra.
+- Numeración de documentos y resumen de IVA pensados para la fiscalidad española.
+
+Tecnología: Python en el servidor; HTML, CSS y JavaScript en el cliente; Docker para el despliegue.
+
+El código es privado porque OfiGremio es un producto comercial. Autor: [Pablo Acebrón](https://github.com/pabloacebron10-droid).
+
 **[Abrir OfiGremio en la nube](https://ofigremio-production.up.railway.app)**
 
 La aplicación actual se utiliza desde el navegador del ordenador, móvil o tablet.
